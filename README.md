@@ -48,6 +48,7 @@ Contents:
   - [Preparing figures and tables for presentation slides and paper](#preparing-figures-and-tables-for-presentation-slides-and-paper)
     - [Presentation slides](#presentation-slides)
     - [Paper Draft](#paper-draft)
+  - [xi. Requesting letters of recommendation](#xi-requesting-letters-of-recommendation)
 - [2. Keeping files organized](#2-keeping-files-organized)
   - [i. General project organization](#i-general-project-organization)
   - [ii. Working with GitHub](#ii-working-with-github)
@@ -512,6 +513,25 @@ To backup the data on our external hard drive, we should first create a copy of 
 ### Paper Draft
 1. The numbers, tables, and figures must be included with relative paths and not full paths.
 2. All of the results in the paper should be created by scripts (This include all the numbers in the paper) 
+
+## xi. Requesting letters of recommendation
+When you ask me for a letter of recommendation for graduate school applications, send me the materials below as early as you can. The more I know about your background and about the work you have done with me, the better the letter I can write.
+
+1. **Share a folder with your application materials.** Send me a link to a Google Drive (or Dropbox) folder that contains:
+    - All of your transcripts.
+    - Your most recent CV.
+    - The latest version of your statement of purpose (SOP).
+    - A Google Sheet or Excel file that lists each program you are applying to, with one row per program and columns for the university, school, program or degree name, and submission deadline.
+
+    Keep these files in the shared folder and update them there as they change, so that I always see the latest version.
+
+2. **Write two short documents to help me with the letter.** Add them to the same folder:
+    - **Major activities**. A Word document with bullet points on the major activities you have performed in your work with me. It does not need to be very detailed: four or five bullet points are enough.
+    - **Self-assessment**. A self-assessment of your performance: what you did well, what you did less well and what you learned from it, and your reflections on what you have learned from working with me.
+
+3. **Send what you have early.** Share the folder as soon as you can, even if some items are incomplete. A partially complete folder is already useful to me while you finish the rest.
+
+This list is adapted from [Karthik Muralidharan's instructions for requesting letters of recommendation](https://docs.google.com/document/d/16sTiN0hR93rnHymLVir8hTDFvvMEta_jwBqDbuzIktY/edit).
 
 # 2. Keeping files organized
 ## i. General project organization
