@@ -45,10 +45,10 @@ Contents:
     - [Comments in Asana](#comments-in-asana)
     - [Reports](#reports)
     - [Tables and figures](#tables-and-figures)
-  - [Preparing figures and tables for presentation slides and paper](#preparing-figures-and-tables-for-presentation-slides-and-paper)
+  - [xi. Preparing figures and tables for presentation slides and paper](#xi-preparing-figures-and-tables-for-presentation-slides-and-paper)
     - [Presentation slides](#presentation-slides)
     - [Paper Draft](#paper-draft)
-  - [xi. Requesting letters of recommendation](#xi-requesting-letters-of-recommendation)
+  - [xii. Requesting letters of recommendation](#xii-requesting-letters-of-recommendation)
 - [2. Keeping files organized](#2-keeping-files-organized)
   - [i. General project organization](#i-general-project-organization)
   - [ii. Working with GitHub](#ii-working-with-github)
@@ -75,18 +75,18 @@ Contents:
   - [ii. Generating different presentation versions](#ii-generating-different-presentation-versions)
 - [4. Conducting Surveys](#4-conducting-surveys)
   - [i. Pre-fieldwork](#i-pre-fieldwork)
-    - [I. Designing the survey](#i-designing-the-survey)
-    - [II. Programming the survey in SurveyCTO](#ii-programming-the-survey-in-surveycto)
-    - [III. IRB](#iii-irb)
-    - [IV. Piloting the survey](#iv-piloting-the-survey)
-    - [V. Hiring of field team](#v-hiring-of-field-team)
+    - [Designing the survey](#designing-the-survey)
+    - [Programming the survey in SurveyCTO](#programming-the-survey-in-surveycto)
+    - [IRB](#irb)
+    - [Piloting the survey](#piloting-the-survey)
+    - [Hiring of field team](#hiring-of-field-team)
   - [ii. During fieldwork](#ii-during-fieldwork)
-    - [VI. Data collection team composition](#vi-data-collection-team-composition)
-    - [VII. Quality checks](#vii-quality-checks)
-    - [VIII. Documenting mistakes](#viii-documenting-mistakes)
-    - [IX. High Frequency Checks (HFC)](#ix-high-frequency-checks-hfc)
+    - [Data collection team composition](#data-collection-team-composition)
+    - [Quality checks](#quality-checks)
+    - [Documenting mistakes](#documenting-mistakes)
+    - [High Frequency Checks (HFC)](#high-frequency-checks-hfc)
       - [**Open-ended and multiple-choice with** **_other_** **option questions**](#open-ended-and-multiple-choice-with-other-option-questions)
-    - [X. Survey Report](#x-survey-report)
+    - [Survey Report](#survey-report)
   - [iii. Post-fieldwork](#iii-post-fieldwork)
 - [5. New research assistant onboarding](#5-new-research-assistant-onboarding)
 - [6. Acknowledgments](#6-acknowledgments)
@@ -503,7 +503,7 @@ To backup the data on our external hard drive, we should first create a copy of 
 2. Before presenting your results, you should always review your results to catch any error. You should check the number of observations, the size of the coefficients, etc. In general, think about it as your research. Do not only produce what you are told to, try to understand if your results make sense. 
 3. Check for outliers and understand the sample that is being used in each regression table/figure.
 
-## Preparing figures and tables for presentation slides and paper
+## xi. Preparing figures and tables for presentation slides and paper
 
 ### Presentation slides
 1. The tables and figures must be included with relative paths and not full paths.
@@ -514,7 +514,7 @@ To backup the data on our external hard drive, we should first create a copy of 
 1. The numbers, tables, and figures must be included with relative paths and not full paths.
 2. All of the results in the paper should be created by scripts (This include all the numbers in the paper) 
 
-## xi. Requesting letters of recommendation
+## xii. Requesting letters of recommendation
 When you ask me for a letter of recommendation for graduate school applications, send me the materials below as early as you can. The more I know about your background and about the work you have done with me, the better the letter I can write.
 
 1. **Share a folder with your application materials.** Send me a link to a Google Drive (or Dropbox) folder that contains:
@@ -1044,7 +1044,7 @@ Some of the projects involve conducting surveys. This section aims to outline th
   - Backup project folders and data.
   - Close IRB.
 
-### I. Designing the survey 
+### Designing the survey 
 
 - Before starting to write a draft, keep in mind the following:
   - Purpose of the survey: you only want to pose questions that are actually aligned with the purpose of the survey. No more, no less.
@@ -1061,7 +1061,7 @@ Some of the projects involve conducting surveys. This section aims to outline th
   - Note that the wording of questions may change and new questions may be added even when data is already being collected.
 - Conduct bench tests: One common practice is to conduct bench tests, which consist of surveying other RAs or people you know to check if the proposed questions in the draft 1) make sense, 2) are efficiently worded, 3) actually ask what you want to ask and 4) are sorted correctly. At this point of the process, a bench test will serve as a preliminary test.
 
-### II. Programming the survey in SurveyCTO 
+### Programming the survey in SurveyCTO 
 
 Once the draft has been tested enough times, it is time to program it using SurveyCTO. SurveyCTO is a platform that allows people to collect high-quality data using mobile phones, tablets, or computers—even offline. For more information, visit [https://www.surveycto.com/](https://www.surveycto.com/). Usually, programming the survey is a cyclical stage.
 
@@ -1072,7 +1072,7 @@ Once the draft has been tested enough times, it is time to program it using Surv
 
 Once you have completed the survey programming, you should perform bench tests with the fieldwork team (field coordinator, supervisors, and surveyors) as well. It is important that all the team practice as they are going to conduct the survey. At the end of them, you should have a well-tested instrument. You may have found some typos, sentences that could be better explained, and perhaps questions that need more context. It is way preferable to find these opportunity areas before starting fieldwork.
 
-### III. IRB
+### IRB
 
 An Institutional Review Board (IRB) is an administrative committee that provides ethical and regulatory oversight of research that involves human subjects. For the case of surveys, it is always necessary to have an IRB involved. Note that for internationally conducted surveys, some local regulations may apply. Most commonly IRB will be approved by the university (in Sean's case, Northwestern - [https://irb.northwestern.edu/submitting-to-the-irb/eirb/](https://irb.northwestern.edu/submitting-to-the-irb/eirb/)). If the project is managed by IPA, IPA has its own IRB that can provide this service.
 
@@ -1085,7 +1085,7 @@ Each project must have an IRB approval, whether it is just one or many surveys. 
 
 The IRB will review the application and send comments if necessary before the approval. It is important to note that all documents must be consistent. Also note that the actual survey cannot be implemented until the IRB approves it. After the approval, you can request an amendment if necessary. This process takes some time and changes cannot be implemented until the amendment is approved. In some institutions, amendments have a cost.
 
-### IV. Piloting the survey 
+### Piloting the survey 
 
 Piloting the survey is an essential step in the process. Its purpose is to test the survey out of the sample, so that when the actual sample is surveyed, the survey is ready. Make sure that the survey is already programmed in SurveyCTO. There can be many series of piloting, in line with its purpose.
 
@@ -1093,7 +1093,7 @@ One thing to measure during pilots is the success rate. Through this analysis, y
 
 It is recommended that a final piloting is held right before the actual fieldwork. It is a simulation of what the actual fieldwork would look like. This is the part of the survey where a lot of improvements can be done. Most of the steps that will be described in the fieldwork section should be implemented during the pilot. During this step of the process, dynamics will be designed.
 
-### V. Hiring of field team 
+### Hiring of field team 
 
 **Hiring supervisors:** Supervisors must have proven data supervisor experience, or extensive survey experience and show aptitude to lead data collection teams and be organized. In particular, supervisors need to be:
 
@@ -1109,7 +1109,7 @@ Supervisor should be hired ideally before the enumerators, and should be employe
 
 ## ii. During fieldwork
 
-### VI. Data collection team composition
+### Data collection team composition
 
 Having a good task distribution by usage of the team is recommended to avoid burnout, and ensure that protocol is followed for all the activities that happen simultaneously during fieldwork. As a result, solo RA work should be discouraged unless no other alternative is possible.
 
@@ -1120,7 +1120,7 @@ Having a good task distribution by usage of the team is recommended to avoid bur
 5. RA - quality controller: this person is in charge of running quality checks and documents mistakes in the field so that the data cleaner can implement those changes.
 6. General coordinator: this person manages the budget, coordinates the whole team and serves as a liaison between the team and the PI.
 
-### VII. Quality checks
+### Quality checks
 
 To ensure that high-quality data is being produced, we must monitor data collection to detect programming errors, surveyor errors, data fabrication, poorly understood questions, and other issues. The two useful tools you must work with to monitor are the **survey tracker** and **back checks**.
 
@@ -1145,7 +1145,7 @@ We recommend adding time stamps for the most important questions, or those you w
 - Monitor surveyors performance.
 - Identify issues during data collection that can't be identified through the survey tracker, such as a poor introductory speech, questions that were not properly asked, or surveyors not making sure they are surveying the right person.
 
-### VIII. Documenting mistakes
+### Documenting mistakes
 
 Errors in the survey, or data entry errors by the enumerators, should be documented in a google sheet shared with the research team.
 
@@ -1174,7 +1174,7 @@ An example flow for how these formats can be employed is as follows:
 
 This format allows having issues with the survey programming organized in a collaborative environment, where any member of the team can document issues with the survey, and can be particularly helpful with larger survey teams where the amount of feedback from enumerators can be overwhelming.
 
-### IX. High Frequency Checks (HFC)
+### High Frequency Checks (HFC)
 
 HFCs are to be run daily (or, with projects of low intensity, every other day), should be reviewed by the RA team daily, and feedback on them (if any) should be prepared for the day after. As a result, it is important to have a dedicated person to run the page and revise the output of these quality checks so that prompt feedback can be given to the enumerators when quality issues arise.
 
@@ -1239,7 +1239,7 @@ They can be addressed in two different ways:
 2. If you are in the late stage of the fieldwork, the responses will be categorized post-fieldwork. In this case, answers will be recoded using non-PII data.
 In either case, you must merge these new categories with the original data collection, so that you have the original question and the new version of the question in the same dataset. Here is an example of a [script that recodes open-ended responses](https://github.com/skhiggins/ra_guide/blob/main/scripts/survey_openended_recoding.R).
 
-### X. Survey Report
+### Survey Report
 
 Another important tool to ensure that high-quality data is being produced is the survey report. The survey report also helps to visualize how data is behaving, have an idea of responses, have evidence of the functionality of a question and double check the surveyor's productivity. For example, if many people answer "Don't know" to question A.3, it means that question A.3 is probably a bad question.
 
